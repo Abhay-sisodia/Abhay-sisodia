@@ -1,40 +1,23 @@
-# Hi, I'm Abhay 👋
+## Abhay Sisodia
 
-**AI & Data Engineer at AuxoAI** · IIT Kanpur '24 · Gurugram, India
+Data and AI engineer at AuxoAI, Gurugram. B.Tech, IIT Kanpur (2024).
 
-I build production data platforms and the AI that runs on top of them: lakehouse and master-data platforms on Databricks, streaming and CDC pipelines, and agents that answer questions about messy enterprise data with evidence, not guesses.
+I work on data platforms and the AI systems built on top of them. At AuxoAI I built a customer master-data platform on Azure Databricks, migrated a 300-table Dataform estate from Azure to BigQuery, and am working on column-level lineage for procedural SQL.
 
-- 🏗️ Built a Customer 360 / MDM platform on Azure Databricks (21 entities, SCD2, golden records) that saves **$450K a year**
-- 🔁 Migrated **300+ Dataform tables** with **410+ data-quality assertions** from Azure to GCP BigQuery with full parity
-- 🔎 Building an **evidence-first lineage engine**: column-level lineage through procedural SQL, queried by a Claude agent over a Neo4j graph
-- 🧩 **LeetCode Knight** · rating 2,098 · top 1.6% globally · 1,960+ problems
+### Projects
 
----
+- [Data-Lineage-Agent](https://github.com/Abhay-sisodia/Data-Lineage-Agent) - Column-level lineage through Oracle PL/SQL and PostgreSQL, with an agent that answers lineage questions from a Neo4j graph. 96.2% precision on a hand-labelled benchmark of 258 edges. Python, ANTLR, SQLGlot, Neo4j, Claude API, MCP.
+- [Mini-Dynamo-KV-Store](https://github.com/Abhay-sisodia/Mini-Dynamo-KV-Store) - Dynamo-style distributed key-value store: consistent hashing, quorum reads and writes, write-ahead log, hinted handoff, anti-entropy. Go, BadgerDB, Prometheus, Grafana.
+- [Transaction-CDC-Streaming](https://github.com/Abhay-sisodia/Transaction-CDC-Streaming) - Change data capture from Postgres to Kafka with Debezium, plus a trigger-based audit trail of column-level changes.
 
-### ⭐ Featured projects
+### Tools
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**Data-Lineage-Agent**](https://github.com/Abhay-sisodia/Data-Lineage-Agent) | Column-level lineage through Oracle PL/SQL at **96.2% precision** on a hand-labelled benchmark (258 edges, 36 packages). Exposes it as a lineage graph that a Claude agent queries through typed tools and MCP | Python · ANTLR · SQLGlot · Neo4j · Claude Agent SDK · MCP · Streamlit |
-| [**Mini-Dynamo-KV-Store**](https://github.com/Abhay-sisodia/Mini-Dynamo-KV-Store) | A Dynamo-style distributed key-value store: consistent hashing, quorum reads/writes, WAL + crash recovery, hinted handoff, anti-entropy, Prometheus/Grafana | Go · BadgerDB · Docker · Prometheus · Grafana |
-| [**Transaction-CDC-Streaming**](https://github.com/Abhay-sisodia/Transaction-CDC-Streaming) | Change data capture from Postgres into Kafka with Debezium, plus a trigger-based audit layer that records column-level before/after diffs as JSONB | Postgres · Debezium · Kafka · Docker |
+Python, SQL, PySpark, Go · Databricks, Delta Lake, BigQuery, Dataform, Airflow · Kafka, Debezium · FastAPI, Docker, Azure DevOps · LangGraph, Claude, Gemini
 
----
+### Certifications
 
-### 🧰 Tech I use at work
+Google Cloud Professional Data Engineer · Databricks Certified Associate Developer for Apache Spark · Google Gemini Enterprise (Agent Development, Deployment)
 
-**Languages:** Python · SQL · PySpark · Go · C++
-**Data platforms:** Databricks · Delta Lake · BigQuery · Dataform · Azure Data Factory · Airflow / Cloud Composer
-**Streaming:** Kafka · Kafka Connect · Debezium · Avro Schema Registry
-**AI:** Claude (Anthropic API, Agent SDK, MCP) · LangGraph · LangChain · Gemini Enterprise
-**Platform:** FastAPI · Docker · AKS · Azure DevOps · Databricks Asset Bundles
-
-### 📜 Certifications
-
-Google Cloud Professional Data Engineer · Google Gemini Enterprise FDE Bootcamp · Gemini Enterprise Agent Development & Deployment · Databricks Certified Associate Developer for Apache Spark
-
----
-
-### 📫 Reach me
+### Contact
 
 [LinkedIn](https://linkedin.com/in/abhay2611) · [LeetCode](https://leetcode.com/u/ab2611/) · sisodiaabhay88@gmail.com
